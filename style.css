@@ -1,0 +1,204 @@
+/* تنسيق عام وضبط الخط */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: right; /* للعربية */
+    direction: rtl; 
+}
+
+/* 1. الخلفية - استبدل 'background.jpg' بمسار صورتك */
+body {
+    background-image: url('background.jpg'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* تنسيق الهيدر */
+header {
+    background-color: rgba(0, 47, 85, 0.95); /* لون أزرق ملكي داكن شفاف قليلاً */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header h1 {
+    margin-top: 0;
+    font-size: 2.5em;
+    border-bottom: 2px solid #ffd700; /* خط ذهبي تحت العنوان */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 2. عرض التاريخ والوقت */
+.datetime-display {
+    font-size: 1.2em;
+    margin: 10px 0 20px;
+    font-weight: bold;
+    color: #a4c6ff;
+}
+
+/* زر الفيسبوك */
+.facebook-btn {
+    display: inline-block;
+    background-color: #1877f2;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1.1em;
+}
+
+.facebook-btn:hover {
+    background-color: #1a6edb;
+    transform: translateY(-2px);
+}
+
+/* تنسيق المحتوى الرئيسي */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.97); 
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* العناوين داخل المحتوى */
+h2 {
+    color: #002f55;
+    border-bottom: 3px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+/* قسم إضافة وظيفة */
+.add-job-section button {
+    background-color: #04AA6D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-bottom: 20px;
+}
+
+/* قسم البحث */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#job-search {
+    flex-grow: 1;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 15px 30px;
+    background-color: #ff9900; /* لون برتقالي للبحث */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.search-box button:hover {
+    background-color: #e68a00;
+}
+
+/* قسم تسجيل الدخول بالفيسبوك */
+.facebook-login-section {
+    text-align: center;
+    padding: 20px;
+    margin: 30px 0;
+    border: 1px solid #cceeff;
+    background-color: #f7fcff;
+    border-radius: 10px;
+}
+.login-note {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* عرض الوظائف */
+.placeholder-text {
+    font-style: italic;
+    color: #888;
+    text-align: center;
+    padding: 40px;
+    border: 1px dashed #ddd;
+    border-radius: 5px;
+}
+
+/* تنسيق الفوتر */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* تعريف الوزير كريم باتنة */
+.about-me {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 10px auto 20px;
+}
+
+.about-me h3 {
+    color: #ffd700; /* لون ذهبي */
+    margin-top: 0;
+}
+
+.admin-fb-link {
+    display: inline-block;
+    color: #a4c6ff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.admin-fb-link:hover {
+    text-decoration: underline;
+}
+
+/* كروت الوظائف - (تستخدمها وظيفة JavaScript) */
+.job-card {
+    background-color: #e9eff1;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 15px;
+}
+.job-card h4 {
+    color: #004d80;
+    margin-top: 0;
+}
+.job-card p {
+    margin: 5px 0;
+    font-size: 0.95em;
+}

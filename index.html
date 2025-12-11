@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عروض العمل والبحث عن عمل حملة3</title>
+    
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/ar_AR/sdk.js#xfbml=1&version=v18.0&appId=YOUR_FACEBOOK_APP_ID" nonce="RANDOM_STRING"></script>
+</head>
+<body>
+    <div id="fb-root"></div>
+
+    <header>
+        <div class="header-content">
+            <h1>💼 عروض العمل والبحث عن عمل حملة3</h1>
+            <p>منصة الوزير كريم باتنة لربط الباحثين عن عمل بالفرص المتاحة.</p>
+            
+            <div id="datetime-display" class="datetime-display"></div>
+
+            <a href="https://www.facebook.com/groups/869402022930501" target="_blank" class="facebook-btn">
+                انضم إلى مجموعة الفيسبوك للمزيد من العروض!
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="add-job-section">
+            <h2>إضافة عرض عمل جديد</h2>
+            <p>**ملاحظة:** تتطلب هذه الوظيفة قاعدة بيانات وخادم (Backend) لاستقبال وحفظ البيانات. هنا سيتم ربط نموذج الإدخال.</p>
+            <button onclick="alert('سيتم فتح نموذج إضافة الوظيفة هنا - يتطلب اتصال قاعدة البيانات')">أضف وظيفة</button>
+        </section>
+        
+        <section class="search-section">
+            <h2>ابحث عن عملك المثالي</h2>
+            <div class="search-box">
+                <input type="text" id="job-search" placeholder="ابحث حسب العنوان، المهارة، أو الموقع..." onkeyup="filterJobs()">
+                <button onclick="filterJobs()">بحث</button>
+            </div>
+        </section>
+
+        <section class="facebook-login-section">
+            <h3>تسجيل الدخول ومتابعة المجموعة تلقائياً</h3>
+            <div class="fb-login-button" 
+                 data-width="" 
+                 data-size="large" 
+                 data-button-type="login_with" 
+                 data-layout="rounded" 
+                 data-auto-logout-link="false" 
+                 data-use-continue-as="false"
+                 scope="public_profile,email,groups_access_member_info" 
+                 onlogin="checkLoginState();">
+                 تسجيل الدخول والمتابعة
+            </div>
+            <p class="login-note">بالتسجيل، سيتم ربط حسابك ومتابعة المجموعة تلقائياً (يتطلب صلاحيات من فيسبوك).</p>
+        </section>
+
+        <section class="job-listings" id="job-listings">
+            <h2>آخر عروض العمل (من قاعدة البيانات)</h2>
+            <p class="placeholder-text">... سيتم عرض الوظائف المضافة من قبل المستخدمين بعد ربط قاعدة البيانات ...</p>
+        </section>
+    </main>
+
+    <footer>
+        <section class="about-me">
+            <h3>👑 مسؤول الموقع: الوزير كريم باتنة</h3>
+            <p>أهلاً بكم في المنصة الخاصة بكم! أنا **الوزير كريم** من **باتنة**، مؤسس هذه المنصة الملتزمة بتقديم أفضل الفرص الوظيفية. هدفي هو بناء مجتمع قوي يخدم الباحثين عن عمل والشركات في الجزائر. تفاعلك وإضافاتك هي أساس نجاحنا المشترك.</p>
+            <p>للتواصل الشخصي والاستفسارات:</p>
+            <a href="https://www.facebook.com/sacky.batna" target="_blank" class="admin-fb-link">صفحة الفيسبوك الخاصة بي</a>
+        </section>
+        <p>&copy; 2025 عروض العمل والبحث عن عمل حملة3. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
